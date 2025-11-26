@@ -1,0 +1,4 @@
+This repository contains most of the contents of 4.4BSD-Lite2
+Notable omissions: the contrib and old directories, and kerberosIV.
+
+I'm wondering how much I can do with it.
